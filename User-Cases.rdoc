@@ -1,0 +1,36 @@
+Use cases
+
+| Name  | AddTask |
+| ------------- | ------------- |
+| Actor:        | Task Requestor  |
+| Goal:  | to add a task on to requestor tasks list |
+| Trigger: |requestor clicks the add option |
+| Goal:  | to add a task on to requestor tasks list |
+| Pre-Condition |task requestor knows tile, description and status of the task |
+| Post-Condition  |upon success new add task is saved to list of tasks |
+| Basic Flow |
+|1.	requestor clicks the add option|
+|2.	system displays title description and status fields to be filled.|
+|3.	requestor enters required fields requestor is directed back to list of tasks with new task added|
+ 
+
+
+
+
+2.add to task
+3.edit task
+4.viewTasks
+5.deletetask
+6.createProfile
+7.editProfile
+8.viewtaskdetails
+9.viewUser
+10.Searchkeywords
+11.viewbids
+9.makeabid
+10.acceptabid
+11.declineabid
+13.AssignedTasks
+14.attachedphoto
+15.specifylocation
+16.viewgeolocation

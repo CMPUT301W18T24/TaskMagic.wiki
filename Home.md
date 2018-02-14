@@ -9,5 +9,6 @@ The team consists of:
 * Hamdi Yusuf (hyusuf4) 
 
 # **Reference Documentation**
-
-# **Meeting minutes**
+* [[User Stories|User-Stories]]
+# **Meeting Records**
+* [[Google Document of Lab Meetings Records|]]

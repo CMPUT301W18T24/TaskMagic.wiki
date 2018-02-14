@@ -16,7 +16,8 @@
 | **Extends** | |
 | **Related Artifacts** | |
 
-#### US 01.02.01: As a task requester, I want to view a list of my tasks, with their titles and statuses.
+### US 01.02.01
+#### As a task requester, I want to view a list of my tasks, with their titles and statuses.
 ##### Use Case 2: Task List
 |  Category | Description |   
 |---|---|  
@@ -31,7 +32,8 @@
 | **Extends** | |
 | **Related Artifacts** | |
 
-#### US 01.03.01: As a task requester, I want to edit the details for any one of my tasks.
+### US 01.03.01
+#### As a task requester, I want to edit the details for any one of my tasks.
 ##### Use Case 3: Edit Task
 |  Category | Description |   
 |---|---|  
@@ -46,7 +48,8 @@
 | **Extends** | |
 | **Related Artifacts** | |
 
-#### US 01.04.01: As a task requester, I want to delete a task of mine.
+### US 01.04.01
+#### As a task requester, I want to delete a task of mine.
 ##### Use Case 4: Delete Task
 |  Category | Description |   
 |---|---|  
@@ -63,7 +66,8 @@
 
 
 # Task Details
-#### US 02.01.01: As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
+### US 02.01.01
+#### As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
 ##### Use Case 5: Task Details
 |  Category | Description |   
 |---|---|  
@@ -78,7 +82,8 @@
 | **Extends** | |
 | **Related Artifacts** | |
 
-#### US 02.02.01: As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done. Bidded means at least one provider bidded on the task.
+### US 02.02.01
+#### As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done. Bidded means at least one provider bidded on the task.
 ##### Use Case 6: Task Status
 |  Category | Description |   
 |---|---|  
@@ -94,7 +99,8 @@
 | **Related Artifacts** | |
 
 # User Profile
-#### US 03.01.01: As a user, I want a profile with a unique username and my contact information.
+### US 03.01.01
+#### As a user, I want a profile with a unique username and my contact information.
 ##### Use Case 7: User Profile
 |  Category | Description |   
 |---|---|  

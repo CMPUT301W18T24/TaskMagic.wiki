@@ -7,3 +7,7 @@ The team consists of:
 * Steven Yan (UnevenSteven)
 * Harrold Paderan(hpaderan)
 * Hamdi Yusuf (hyusuf4) 
+
+# **Reference Documentation**
+
+# **Meeting minutes**

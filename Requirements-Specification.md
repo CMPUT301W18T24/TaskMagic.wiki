@@ -1,6 +1,7 @@
 # Task Basics
 
-#### US01.01.01: As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
+### US01.01.01 
+#### As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
 ##### Use Case 1:  Add Task
 |  Category | Description |   
 |---|---|  

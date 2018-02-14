@@ -1,4 +1,4 @@
-# **Terms**
+# **Basic Functions**
 |  Item | Definition |   
 |---|---|  
 | **TaskMagic/App** |Refer to this application, where app users can use it to view, create, or edit their task  |

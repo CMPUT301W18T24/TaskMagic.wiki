@@ -13,7 +13,7 @@ Use cases
 |2.	system displays title description and status fields to be filled.|
 |3.	requestor enters required fields requestor is directed back to list of tasks with new task added|
  
-
+|------|---------|
 
 
 

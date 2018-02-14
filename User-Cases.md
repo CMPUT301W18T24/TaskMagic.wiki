@@ -1,18 +1,18 @@
-use cases
-1.add to task
-2.edit task
-3.viewTasks
-3.deletetask
-4.createProfile
-5.editProfile
-6.viewtaskdetails
-7.viewUser
-8.Searchkeywords
-10.viewbids
+1. use cases
+2.add to task
+3.edit task
+4.viewTasks
+5.deletetask
+6.createProfile
+7.editProfile
+8.viewtaskdetails
+9.viewUser
+10.Searchkeywords
+11.viewbids
 9.makeabid
 10.acceptabid
 11.declineabid
-12.AssignedTasks
+13.AssignedTasks
 14.attachedphoto
 15.specifylocation
 16.viewgeolocation

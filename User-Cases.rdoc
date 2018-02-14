@@ -71,13 +71,13 @@ Use cases
 | Actors | 
 ????
 
-9.makeabid
+12.makeabid
 
 | Name |
 
-10.acceptabid
-11.declineabid
-13.AssignedTasks
-14.attachedphoto
-15.specifylocation
-16.viewgeolocation
+13.acceptabid
+14.declineabid
+15.AssignedTasks
+16.attachedphoto
+17.specifylocation
+18.viewgeolocation

@@ -1,5 +1,19 @@
 Use cases
 
+| Name  | AddTask |
+| ------------- | ------------- |
+| **Actor:**       | Task Requestor  |
+| **Goal:**  | to add a task on to requestor tasks list |
+| **Trigger:** |requestor clicks the add option |
+| **Goal:**  | to add a task on to requestor tasks list |
+| **Pre-Condition** |task requestor knows tile, description and status of the task |
+| **Post-Condition**  |upon success new add task is saved to list of tasks |
+| **Basic Flow** |
+|1.	requestor clicks the add option|
+|2.	system displays title description and status fields to be filled.|
+|3.	requestor enters required fields requestor is directed back to list of tasks with new task added|
+ 
+|------|---------|
 
 
 
@@ -9,11 +23,58 @@ Use cases
 5.deletetask
 6.createProfile
 7.editProfile
+
 8.viewtaskdetails
+
+| Name | ViewTaskDetails |
+| ----------- | ----------|
+| Actors | TaskRequester, TaskProvider |
+| Goal | Go to details page of specific task |
+| Trigger | User click on task from feed |
+| Pre-Condition | Task must exist |
+| Post-Condition | null |
+| Basic Flow | (1) from feed, click on task (2.) move to task details page |
+| Alternate Flow | (instead of from feed, task can be from friend's page or private message) |
+| ---------- | -----------| 
+
 9.viewUser
+
+| Name | ViewUser |
+| --- | --- |
+| Actors | TaskRequester, TaskProvider |
+| Goal | To view a user's public profile |
+| Trigger | User click on another User's username/picture |
+| Pre-Condition | Valid user must exist |
+| Post-Condition | Move to profile page of selected user |
+| Basic Flow | (1) Click on user's username/picture (2) move to profile of selected user |
+| Alternate Flow | (User can be found from friend's page or private message) |
+| Exception | User trying to view is 'blocked' by user trying to be viewed |
+
 10.Searchkeywords
+
+| Name | SearchKeywords |
+| --- | --- |
+| Actors | TaskProvider |
+| Goal | Filter tasks on feed, displaying only those with specified keywords |
+| Trigger | User types keywords on search bar and clicks search button |
+| Pre-Condition | asdf |
+| Post-Condition | The tasks displayed on the feed should only be ones with the keyword/s on name/description |
+| Basic Flow | (1)User clicks on search bar (2)keyboard appears and user types keywords (3)User clicks search button (4)feed updates to show smaller list |
+| Alternate Flow | null |
+| Exception | IF feed is empty (no tasks posted) display empty list message; IF no task matches keywords, display empty list message |
+| --- | --- |
+
 11.viewbids
+
+| Name | ViewBids |
+| --- | ---|
+| Actors | 
+????
+
 9.makeabid
+
+| Name |
+
 10.acceptabid
 11.declineabid
 13.AssignedTasks

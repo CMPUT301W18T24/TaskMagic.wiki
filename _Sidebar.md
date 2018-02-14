@@ -6,6 +6,3 @@
 
 [Project Part 3](https://github.com/CMPUT301W18T24/TaskMagic/wiki#project-part-3)
 
-[Project Part 4](https://github.com/CMPUT301W18T24/TaskMagic/wiki#project-part-4)
-
-[Project Part 5](https://github.com/CMPUT301W18T24/TaskMagic/wiki#project-part-5)

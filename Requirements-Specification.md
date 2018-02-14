@@ -114,3 +114,93 @@
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
+
+### US 03.02.01
+#### As a user, I want to edit the contact information in my profile.
+##### Use Case 8: Edit Contact
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** |  |
+| **Goal** |   |
+| **Trigger** |  |
+| **PreCondition** |  |
+| **PostCondition**|  |
+| **Flow** |   |
+| **Exceptions** | |
+| **Includes**|  |
+| **Extends** | |
+| **Related Artifacts** | |
+
+### US 03.03.01
+#### As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
+##### Use Case 9:
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** |  |
+| **Goal** |   |
+| **Trigger** |  |
+| **PreCondition** |  |
+| **PostCondition**|  |
+| **Flow** |   |
+| **Exceptions** | |
+| **Includes**|  |
+| **Extends** | |
+| **Related Artifacts** | |
+
+# Searching 
+### US 04.01.01
+#### As a task provider, I want to specify a set of keywords, and search for all tasks, with status: requested or bidded, whose description contains all the keywords.
+### US 04.02.01
+#### As a task provider, I want search results to show each task with its task requester username, title, status, lowest bid so far (if any).
+##### Use Case 10: Keywords Search
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** |  |
+| **Goal** |   |
+| **Trigger** |  |
+| **PreCondition** |  |
+| **PostCondition**|  |
+| **Flow** |   |
+| **Exceptions** | |
+| **Includes**|  |
+| **Extends** | |
+| **Related Artifacts** | |
+
+# Task Bidding
+### US 05.01.01
+#### As a task provider, I want to make a bid on a given task with status: requested or bidded, using a monetary amount.
+##### Use Case 11: Make Bids
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** |  |
+| **Goal** |   |
+| **Trigger** |  |
+| **PreCondition** |  |
+| **PostCondition**|  |
+| **Flow** |   |
+| **Exceptions** | |
+| **Includes**|  |
+| **Extends** | |
+| **Related Artifacts** | |
+
+### US 05.02.01
+#### As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
+##### Use Case 12: Make Bids
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** |  |
+| **Goal** |   |
+| **Trigger** |  |
+| **PreCondition** |  |
+| **PostCondition**|  |
+| **Flow** |   |
+| **Exceptions** | |
+| **Includes**|  |
+| **Extends** | |
+| **Related Artifacts** | |
+
+
+
+
+
+

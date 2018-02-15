@@ -1,5 +1,5 @@
 # **Release Planning - Time Schedule**
-Please refer to Documentation folder for tables used release planning.
+Please refer to Documentation folder for tables used in release planning.
 ![Schedule](https://i.imgur.com/2kYYNiG.png)
 
 # **Release Planning - Use Case Breakdown**

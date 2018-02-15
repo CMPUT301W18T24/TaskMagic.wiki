@@ -84,17 +84,17 @@
 
 ### US 02.02.01
 #### As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done. Bidded means at least one provider bidded on the task.
-##### Use Case 6: Task Status
+##### Use Case 6: set Task Status
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |   |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** | |
-| **Includes**|  |
+| **Participating Actors** |Requester  |
+| **Goal** | Set status of a task  |
+| **Trigger** | Requester wants to set status of a task he has. |
+| **PreCondition** | Requester has a task on his list selected |
+| **PostCondition**| On success, status of the task satisfies requester’s expectation |
+| **Flow** | 1.    Requester chooses to set status<br>2.    Requester selects a status from a list<br>3.    System saves information to database|
+| **Exceptions** |2.1 Illegal status is chosen, fail message is displayed, no saving occurs<br>3.1 Fails to save information to database, fail message is displayed and no saving occurs.|
+| **Includes**| View details; Notify |
 | **Extends** | |
 | **Related Artifacts** | |
 
@@ -104,15 +104,15 @@
 ##### Use Case 7: User Profile
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |   |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** | |
+| **Participating Actors** | User|
+| **Goal** | See profile of a user  |
+| **Trigger** | A user wants to see profile of a user |
+| **PreCondition** | User knows the username of whose profile he wants to view |
+| **PostCondition**| The profile of the username provided is shown |
+| **Flow** | 1.    User chooses to view user profile by providing username<br>2.    System fetches information from database<br>3.    Matched profile is shown|
+| **Exceptions** |2.1 No matched user profile in database, a “Not found.” Message is displayed<br>2.2 Fails to fetch information from database. An error message is displayed. |
 | **Includes**|  |
-| **Extends** | |
+| **Extends** | Edit profile|
 | **Related Artifacts** | |
 
 ### US 03.02.01
@@ -120,14 +120,14 @@
 ##### Use Case 8: Edit Contact
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |   |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** | |
-| **Includes**|  |
+| **Participating Actors** |User  |
+| **Goal** |  User saves changes to his own user profile |
+| **Trigger** | User wants to modify his profile |
+| **PreCondition** | User logged in |
+| **PostCondition**| On success, changes made by user is saved to database |
+| **Flow** | 1.    User chooses to view his profile<br>2.    User chooses to edit his profile<br>3.    User made changes to his profile<br>4.    User confirms the changes<br>5.    System saves the changes to database  |
+| **Exceptions** |4.1 Illegal changes entered. User is notified and nothing is saved |
+| **Includes**| View profile |
 | **Extends** | |
 | **Related Artifacts** | |
 

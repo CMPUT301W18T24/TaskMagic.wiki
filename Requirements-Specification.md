@@ -5,31 +5,31 @@
 ##### Use Case 1:  Add Task
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |   |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** | |
+| **Participating Actors** |Requester|
+| **Goal** |Requester adds a task to his tasks assigned list with <br> details  |
+| **Trigger** |  Requester wants to assign a new task |
+| **PreCondition** |Requester logged in  |
+| **PostCondition**|On success, a new task is added to the task requester's <br> task list and able to be made bid on by task providers  |
+| **Flow** |1. System prompts task requester to provide required <br> detail <br> 2. Task requester confirms to add new task <br> 3. System saves information to database <br> 4. System displays success message  |
+| **Exceptions** |2.1 Invalid information entered <br> 2.2 Required information is empty <br> 3. Task already exists |
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
 
 ### US 01.02.01
 #### As a task requester, I want to view a list of my tasks, with their titles and statuses.
-##### Use Case 2: Task List
+##### Use Case 2: View List
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |   |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** | |
+| **Participating Actors** |Requester  |
+| **Goal** |A list of requester's task displayed with titles and <br> statuses   |
+| **Trigger** |Requester wants to view his list of tasks with titles and <br> statuses |
+| **PreCondition** | Requester logged in |
+| **PostCondition**|On success, a list of requester's task is displayed with title <br> and status of each task.  |
+| **Flow** |1. Task requester requests information from system <br> 2. System fetches information from database <br> 3. System displays success message   |
+| **Exceptions** |2.1 Fetching information from database fails <br> 2.2 No matched information <br> 3. Requester has no task to be displayed |
 | **Includes**|  |
-| **Extends** | |
+| **Extends** |10. Bid on task|
 | **Related Artifacts** | |
 
 ### US 01.03.01
@@ -37,31 +37,31 @@
 ##### Use Case 3: Edit Task
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |   |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** | |
-| **Includes**|  |
-| **Extends** | |
+| **Participating Actors** | Requester |
+| **Goal** |Requester adds a task to his tasks assigned list <br> with details   |
+| **Trigger** | Requester wants to edit a task |
+| **PreCondition** |Reuqester has task(s) in his task list and is selected  |
+| **PostCondition**|On success, the selected task shows changes according to <br> the editing  |
+| **Flow** |1. System prompts task requester to provide required <br> details <br> 2. Task requester confirms to add new task <br> 3. System saves information to database <br> 4. System displays success message  |
+| **Exceptions** |2.1 Invalid information entered <br> 2.2 Required information remains empty <br> 3.1 Task already exists |
+| **Includes**|5. View details |
+| **Extends** |7. Set status |
 | **Related Artifacts** | |
 
 ### US 01.04.01
 #### As a task requester, I want to delete a task of mine.
-##### Use Case 4: Delete Task
+##### Use Case 4: Remove Task
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |   |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** | |
+| **Participating Actors** |Requester |
+| **Goal** |Delete a task from requester's list   |
+| **Trigger** |Requester wants to delete a task from his task list  |
+| **PreCondition** |Requester logged in and has a task to be removed on his <br> list. The task must not be assigned (or done) |
+| **PostCondition**| On success, the removed task no longer exists   |
+| **Flow** |1. Requester selects a task from his list <br> 2. Requester chooses to delete the task <br> 3. Requester confirms to delete the task <br> 4. System removes information of the task in database <br> 5. System display success message |
+| **Exceptions** |3.1 The task is not allowed to be removed (assigned or <br> done), proper message displayed |
 | **Includes**|  |
-| **Extends** | |
+| **Extends** |6. Search |
 | **Related Artifacts** | |
 
 

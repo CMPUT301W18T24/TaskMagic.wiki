@@ -1,6 +1,7 @@
 ## **Release Planning - Time Schedule**
 Please refer to Documentation folder for tables used in release planning.
 Below is a breakdown of when the team would like to get each project part completed.
+All dates of completion may be subjected to changes.
 
 ![Schedule](https://i.imgur.com/2kYYNiG.png)
 

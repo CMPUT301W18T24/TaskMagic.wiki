@@ -183,9 +183,9 @@
 | **Extends** | |
 | **Related Artifacts** | |
 
-### US 05.02.01
-#### As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
-##### Use Case 12: Make Bids
+### US 05.03.01
+#### As a task requester, I want to be notified of a bid on my tasks.
+##### Use Case 12: notification 
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -198,6 +198,23 @@
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
+
+### US 05.02.01
+#### As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
+##### Use Case 12: Bidding list
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** |  |
+| **Goal** |   |
+| **Trigger** |  |
+| **PreCondition** |  |
+| **PostCondition**|  |
+| **Flow** |   |
+| **Exceptions** | |
+| **Includes**|  |
+| **Extends** | |
+| **Related Artifacts** | |
+
 
 
 

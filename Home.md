@@ -4,7 +4,7 @@ The team consists of:
 * Fanjie Shen (FEZZDINO)
 * Yuandi Wu (wuyuandi)
 * Yipu Chen (Yipu Chen)
-* Steven Yan (UnevenSteven)
+* Shi Yan (UnevenSteven)
 * Harrold Paderan(hpaderan)
 * Hamdi Yusuf (hyusuf4) 
 

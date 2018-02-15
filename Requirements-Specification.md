@@ -71,15 +71,15 @@
 ##### Use Case 5: Task Details
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |   |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** | |
+| **Participating Actors** | Requester |
+| **Goal** | Shows details like title, description, status and lowest bid etc.  |
+| **Trigger** | Requester wants to view details of a task |
+| **PreCondition** | Requester has task(s) in his task list and is selected. |
+| **PostCondition**| On success, the selected task shows its details |
+| **Flow** |  1.    Requester selects a task from his list<br>2.    Requester chooses to view details of the task<br>3.    System fetches information from database<br>4.    System displays task details |
+| **Exceptions** |1.1 No task on the list<br>3.1 Fetching information fails, a fail message is displayed |
 | **Includes**|  |
-| **Extends** | |
+| **Extends** |3.Edit task |
 | **Related Artifacts** | |
 
 ### US 02.02.01

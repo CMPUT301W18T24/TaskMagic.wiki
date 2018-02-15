@@ -5,7 +5,7 @@
 ##### Use Case 1:  Add Task
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |Requester|
+| **Participating Actors** | Task Requester|
 | **Goal** |Requester adds a task to his tasks assigned list with <br> details  |
 | **Trigger** |  Requester wants to assign a new task |
 | **PreCondition** |Requester logged in  |
@@ -21,7 +21,7 @@
 ##### Use Case 2: View List
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |Requester  |
+| **Participating Actors** | Task Requester  |
 | **Goal** |A list of requester's task displayed with titles and <br> statuses   |
 | **Trigger** |Requester wants to view his list of tasks with titles and <br> statuses |
 | **PreCondition** | Requester logged in |
@@ -37,7 +37,7 @@
 ##### Use Case 3: Edit Task
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Requester |
+| **Participating Actors** | Task Requester |
 | **Goal** |Requester adds a task to his tasks assigned list <br> with details   |
 | **Trigger** | Requester wants to edit a task |
 | **PreCondition** |Reuqester has task(s) in his task list and is selected  |
@@ -53,7 +53,7 @@
 ##### Use Case 4: Remove Task
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |Requester |
+| **Participating Actors** | Task Requester |
 | **Goal** |Delete a task from requester's list   |
 | **Trigger** |Requester wants to delete a task from his task list  |
 | **PreCondition** |Requester logged in and has a task to be removed on his <br> list. The task must not be assigned (or done) |
@@ -71,7 +71,7 @@
 ##### Use Case 5: Task Details
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Requester |
+| **Participating Actors** | Task Requester |
 | **Goal** | Shows details like title, description, status and lowest bid etc.  |
 | **Trigger** | Requester wants to view details of a task |
 | **PreCondition** | Requester has task(s) in his task list and is selected. |
@@ -87,7 +87,7 @@
 ##### Use Case 6: set Task Status
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |Requester  |
+| **Participating Actors** | Task Requester  |
 | **Goal** | Set status of a task  |
 | **Trigger** | Requester wants to set status of a task he has. |
 | **PreCondition** | Requester has a task on his list selected |
@@ -117,10 +117,12 @@
 
 ### US 03.02.01
 #### As a user, I want to edit the contact information in my profile.
+### US 03.03.01
+#### As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
 ##### Use Case 8: Edit Contact
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |User  |
+| **Participating Actors** | User  |
 | **Goal** |  User saves changes to his own user profile |
 | **Trigger** | User wants to modify his profile |
 | **PreCondition** | User logged in |
@@ -131,8 +133,7 @@
 | **Extends** | |
 | **Related Artifacts** | |
 
-### US 03.03.01
-#### As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
+
 ##### Use Case 9:
 |  Category | Description |   
 |---|---|  
@@ -155,15 +156,16 @@
 ##### Use Case 10: Keywords Search
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |   |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** | |
-| **Includes**|  |
-| **Extends** | |
+| **Participating Actors** | Task Provider |
+| **Goal** | Show a list of matched tasks with specified keywords  |
+| **Trigger** | Provider wants to see all tasks satisfied keywords provided |
+| **PreCondition** | Keywords provided |
+| **PostCondition**| Any tasks with status: requested or bidded matches the keywords provided is shown in a list |
+| **Flow** | 1.    Provider specifies keywords<br>2.    Provider presses ‘Search’ button<br>3.    System fetches information from database<br>4.    System displays tasks information |
+| **Exceptions** | 3.1 Fetching error, fail message is displayed<br>4.1 No task matches. A “No result.” message is displayed
+|
+| **Includes**| View list |
+| **Extends** | Search via geo|
 | **Related Artifacts** | |
 
 # Task Bidding
@@ -172,14 +174,15 @@
 ##### Use Case 11: Make Bids
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |   |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** | |
-| **Includes**|  |
+| **Participating Actors** | Task Provider |
+| **Goal** | Bid on a task using a monetary amount  |
+| **Trigger** | Provider wants to bid on a task |
+| **PreCondition** | A requested or bidded task is selected by provider |
+| **PostCondition**| On success, a bid is made. Amount bidded by provider is shown to the selected task. Status of task is now bidded if it’s requested initially. |
+| **Flow** |  1.    Provider selects a task<br>2.    Provider chooses to bid on the task<br>3.    System prompts to enter a monetary amount<br>4.    Provider enters an amount<br>5.    System saves information to database |
+| **Exceptions** |2.1 Task is not biddable. No saving occurs and provider is notified<br>4.1 An illegal amount is entered. No saving occurs and provider is notified<br>5.1 Fails to save information. Error message is displayed.
+ |
+| **Includes**| View list |
 | **Extends** | |
 | **Related Artifacts** | |
 
@@ -188,13 +191,14 @@
 ##### Use Case 12: notification 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |   |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** | |
+| **Participating Actors** | User |
+| **Goal** | User is notified by a notification  |
+| **Trigger** | when status of one of his task is changed. Either bidded or accepted |
+| **PreCondition** | User has a task that is biddable or acceptable |
+| **PostCondition**| On success, user received a notification indicating status of task is changed |
+| **Flow** |  1.    Status of a task of user is changed and noticed by system<br>2.    Notification is sent to user<br>3.    User received the notification
+ |
+| **Exceptions** |1.1 System does not acknowledge the change, no notification is made |
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |

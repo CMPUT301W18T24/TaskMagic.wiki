@@ -68,7 +68,7 @@
 # Task Details
 ### Use Case 5: View Task Details
 ##### US 02.01.01, 05.05.01
-##### See TaskMagic.png -> View Task Flow -> ViewTask
+##### See TaskMagic.png -> View Task Flow -> ViewTask; Also see View Bids on Task
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Requester |

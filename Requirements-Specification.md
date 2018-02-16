@@ -247,31 +247,31 @@
 | **Related Artifacts** | |
 
 ### US 10.02.01
-##### Use Case 17: Search Via Geo
+##### Use Case 17: View Location
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Provider |
-| **Goal** | View all available tasks having geo location within 5km of provider’s current location |
-| **Trigger** | Provider wants to view all available tasks near him. |
-| **PreCondition** | Provider’s current geo location is available. |
-| **PostCondition**| On success, all tasks (requested or bidded) within 5km of provider’s current geo location is shown on a map. |
-| **Flow** |  1.    Provider chooses to search via geo<br>2.    System gets provider’s current geo location<br>3.    System fetches information from database<br>4.    A map of all available tasks is shown |
-| **Exceptions** | 2. Fails to get current location<br>2.1 Provider is notified through a message<br>3. Fails to fetch information from database<br>3.1 An error message is displayed<br>4. No matched result<br>4.1 A “No available task nearby.” is displayed. |
+| **Participating Actors** | User |
+| **Goal** | View geo location of a task on a map |
+| **Trigger** | Requester or provider wants to know geo information of a task |
+| **PreCondition** | User knows which task he wants to know about geo location |
+| **PostCondition**| On success, a map indicating geo location of a task is displayed |
+| **Flow** |  1.    User indicates which task he wants to view<br>2.    System fetches information of the task from database<br>3.    Geo location on a map is shown |
+| **Exceptions** | 2. No geo location of the selected task is found in database <br>2.1 User is notified that no geo location of that task is found. |
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
 
 ### US 10.03.01
-##### Use Case 17: View Location
+##### Use Case 17: Search Via Geo
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User|
-| **Goal** | View geo location of a task on a map. |
-| **Trigger** | Requester or provider wants to know geo information of a task. |
-| **PreCondition** | User knows which task he wants to know about geo location. |
-| **PostCondition**| On success, a map indicating geo location of a task is displayed. |
-| **Flow** |  1.    User indicates which task he wants to view<br>2.    System fetches information of the task from database<br>3.    Geo location on a map is shown |
-| **Exceptions** | 2. No geo location of the selected task is found in database<br>2.1 User is notified that no geo location of that task is found |
+| **Participating Actors** | Provider|
+| **Goal** | View all available tasks having geo location within 5km of provider’s current location |
+| **Trigger** | Provider wants to view all available tasks near him |
+| **PreCondition** | Provider’s current geo location is available |
+| **PostCondition**| On success, all tasks (requested or bidded) within 5km of provider’s current geo location is shown on a map |
+| **Flow** |  1.    Provider chooses to search via geo<br>2.    System gets provider’s current geo location<br>3.    System fetches information from database<br>4.    A map of all available tasks is shown |
+| **Exceptions** | 2. Fails to get current location<br>2.1 Provider is notified through a message<br>3. Fails to fetch information from database<br>3.1 An error message is displayed<br>4. No matched result<br>4.1 A “No available task nearby.” is displayed. |
 | **Includes**| 6.Search |
 | **Extends** | |
 | **Related Artifacts** | |

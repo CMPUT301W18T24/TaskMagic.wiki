@@ -186,7 +186,7 @@
 
 ### US 05.03.01
 #### As a task requester, I want to be notified of a bid on my tasks.
-##### Use Case 12: notification 
+##### Use Case 12: Get Notification 
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
@@ -194,16 +194,15 @@
 | **Trigger** | when status of one of his task is changed. Either bidded or accepted |
 | **PreCondition** | User has a task that is biddable or acceptable |
 | **PostCondition**| On success, user received a notification indicating status of task is changed |
-| **Flow** |  1.    Status of a task of user is changed and noticed by system<br>2.    Notification is sent to user<br>3.    User received the notification
- |
-| **Exceptions** |1.1 System does not acknowledge the change, no notification is made |
+| **Flow** |  1.    Status of a task of user is changed and noticed by system<br>2.    Notification is sent to user<br>3.    User received the notification|
+| **Exceptions** |1.1 System does not acknowledge the change, no notification is made|
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
 
 ### US 05.02.01
 #### As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
-##### Use Case 12: Bidding list
+##### Use Case 13: Bidding list
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -218,7 +217,7 @@
 | **Related Artifacts** | |
 
 
-##### Use Case 13: Draft Task
+##### Use Case 14: Draft Task
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  Requester|
@@ -232,6 +231,64 @@
 | **Includes**|  |
 | **Extends** | 1. Add task; 3. Edit task|
 | **Related Artifacts** | |
+
+##### Use Case 15: Set Photograph
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** |  Requester|
+| **Goal** | Attach a photo as further details of a task.  |
+| **Trigger** | Requester wants to add a photo as further description to a task. |
+| **PreCondition** | Requester has a task to add on and is able to provide a photo by either choosing from photo album or taking a new photo. |
+| **PostCondition**| Photo is attached to the task details and saved to database. |
+| **Flow** |  1.    Requester chooses a task<br>2.    Requester chooses to add a photo<br>3.    Requester selects a photo from album or takes a photo through camera<br>4.    Requester confirms to add<br>5.    Changes is saved to database|
+| **Exceptions** | 3.1 Photo size is too large. Requester is notified and no changes saved
+5.1 Fails to save the photo, requester is notified|
+| **Includes**| 1. Add task; 3. Edit task |
+| **Extends** | |
+| **Related Artifacts** | 15. Restrict photograph size|
+
+##### Use Case 16: View Photograph
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User|
+| **Goal** | View a selected photograph of a task. |
+| **Trigger** | User wants to view a photograph of a task.|
+| **PreCondition** | User knows which photograph he want to view. |
+| **PostCondition**| Photograph selected is shown. |
+| **Flow** |  1.    User indicates which photograph he wants to view<br>2.    System loads photograph from database<br>3.    The selected photograph is shown|
+| **Exceptions** | 2.1 System fails to load the selected photo, an error message is displayed.|
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** ||
+
+
+##### Use Case 17: Restrict Photograph Size
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | SysAdmin|
+| **Goal** | Limit the size of photograph uploaded under 65536 bytes. |
+| **Trigger** | Sys admin wants to set a restriction on uploading photograph. |
+| **PreCondition** | Sys admin knows the restriction he wants to set up. |
+| **PostCondition**| On success, uploading photograph to database has to keep the size under 65536 bytes. |
+| **Flow** |  1.    Sys admin specifies details of restriction<br>2.    Restriction is applied|
+| **Exceptions** | |
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | 13. Set photograph |
+
+##### Use Case 18: Set Location
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | SysAdmin|
+| **Goal** | Limit the size of photograph uploaded under 65536 bytes. |
+| **Trigger** | Sys admin wants to set a restriction on uploading photograph. |
+| **PreCondition** | Sys admin knows the restriction he wants to set up. |
+| **PostCondition**| On success, uploading photograph to database has to keep the size under 65536 bytes. |
+| **Flow** |  1.    Sys admin specifies details of restriction<br>2.    Restriction is applied|
+| **Exceptions** | |
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | 13. Set photograph |
 
 
 

@@ -15,6 +15,7 @@
 | **Status**| The current state of a Task, refer to details|
 | **Date**| The current date or the date of the Task event post/done|
 | **Location**|The current location or the location of the Task event|
+| **Photographs**| The photo that contains details to a task|
 
 
 

@@ -6,6 +6,8 @@
 | **Current User** |Refer to the app user myself  |
 | **Other User** | Users other than myself |
 | **System Administrator**| People who has access to informations or user's data of the app  |
+| **Requester**| The user can ask provider to get a task|
+| **Provider**| The user who can provide some tasks| 
 | **Username/Account** | An unique identification of app user  |
 | **Task Event** |Refer to a single task object |
 | **Task List** | Refer to a view object contains all habit events |

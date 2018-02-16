@@ -11,7 +11,7 @@ Below is a breakdown of each use case and how it relates to each other.<br>
 
 ![Breakdown](https://i.imgur.com/27bB0yV.png)
 
-## **Individual Project Part Planning
+## Individual Project Part Planning
 
 ### Project Part 2:
 

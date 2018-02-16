@@ -1,7 +1,6 @@
 # Task Basics
 
 ### US01.01.01 
-#### As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
 ##### Use Case 1:  Add Task
 |  Category | Description |   
 |---|---|  
@@ -16,8 +15,7 @@
 | **Extends** | |
 | **Related Artifacts** | |
 
-### US 01.02.01
-#### As a task requester, I want to view a list of my tasks, with their titles and statuses.
+### US 01.02.01, 05.02.01, 05.04.01, 06.01.01, 06.02.01
 ##### Use Case 2: View List
 |  Category | Description |   
 |---|---|  
@@ -32,8 +30,7 @@
 | **Extends** |10. Bid on task|
 | **Related Artifacts** | |
 
-### US 01.03.01
-#### As a task requester, I want to edit the details for any one of my tasks.
+### US 01.03.01, 05.06.01, 05.07.01
 ##### Use Case 3: Edit Task
 |  Category | Description |   
 |---|---|  
@@ -49,7 +46,6 @@
 | **Related Artifacts** | |
 
 ### US 01.04.01
-#### As a task requester, I want to delete a task of mine.
 ##### Use Case 4: Remove Task
 |  Category | Description |   
 |---|---|  
@@ -66,9 +62,8 @@
 
 
 # Task Details
-### US 02.01.01
-#### As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
-##### Use Case 5: Task Details
+### US 02.01.01, 05.05.01
+##### Use Case 5: View Task Details
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Requester |
@@ -82,9 +77,24 @@
 | **Extends** |3.Edit task |
 | **Related Artifacts** | |
 
-### US 02.02.01
-#### As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done. Bidded means at least one provider bidded on the task.
-##### Use Case 6: set Task Status
+# Searching 
+### US 04.01.01, 04.02.01
+##### Use Case 6: Search
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Task Provider |
+| **Goal** | Show a list of matched tasks with specified keywords  |
+| **Trigger** | Provider wants to see all tasks satisfied keywords provided |
+| **PreCondition** | Keywords provided |
+| **PostCondition**| Any tasks with status: requested or bidded matches the keywords provided is shown in a list |
+| **Flow** | 1.    Provider specifies keywords<br>2.    Provider presses ‘Search’ button<br>3.    System fetches information from database<br>4.    System displays tasks information |
+| **Exceptions** | 3.1 Fetching error, fail message is displayed<br>4.1 No task matches. A “No result.” message is displayed|
+| **Includes**| View list |
+| **Extends** | Search via geo|
+| **Related Artifacts** | |
+
+### US 02.02.01, 07.01.01, 07.02.01
+##### Use Case 7: Set Task Status
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Requester  |
@@ -99,9 +109,8 @@
 | **Related Artifacts** | |
 
 # User Profile
-### US 03.01.01
-#### As a user, I want a profile with a unique username and my contact information.
-##### Use Case 7: View User Profile
+### US 03.01.01, 03.03.01
+##### Use Case 8: View User Profile
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User|
@@ -116,10 +125,7 @@
 | **Related Artifacts** | |
 
 ### US 03.02.01
-#### As a user, I want to edit the contact information in my profile.
-### US 03.03.01
-#### As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
-##### Use Case 8: Edit User Profile
+##### Use Case 9: Edit User Profile
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User  |
@@ -133,44 +139,9 @@
 | **Extends** | |
 | **Related Artifacts** | |
 
-
-##### Use Case 9:
-|  Category | Description |   
-|---|---|  
-| **Participating Actors** |  |
-| **Goal** |   |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** | |
-| **Includes**|  |
-| **Extends** | |
-| **Related Artifacts** | |
-
-# Searching 
-### US 04.01.01
-#### As a task provider, I want to specify a set of keywords, and search for all tasks, with status: requested or bidded, whose description contains all the keywords.
-### US 04.02.01
-#### As a task provider, I want search results to show each task with its task requester username, title, status, lowest bid so far (if any).
-##### Use Case 10: Keywords Search
-|  Category | Description |   
-|---|---|  
-| **Participating Actors** | Task Provider |
-| **Goal** | Show a list of matched tasks with specified keywords  |
-| **Trigger** | Provider wants to see all tasks satisfied keywords provided |
-| **PreCondition** | Keywords provided |
-| **PostCondition**| Any tasks with status: requested or bidded matches the keywords provided is shown in a list |
-| **Flow** | 1.    Provider specifies keywords<br>2.    Provider presses ‘Search’ button<br>3.    System fetches information from database<br>4.    System displays tasks information |
-| **Exceptions** | 3.1 Fetching error, fail message is displayed<br>4.1 No task matches. A “No result.” message is displayed|
-| **Includes**| View list |
-| **Extends** | Search via geo|
-| **Related Artifacts** | |
-
 # Task Bidding
-### US 05.01.01
-#### As a task provider, I want to make a bid on a given task with status: requested or bidded, using a monetary amount.
-##### Use Case 11: Make Bids
+### US 03.02.01
+##### Use Case 10: Make Bids
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Provider |
@@ -185,8 +156,7 @@
 | **Related Artifacts** | |
 
 ### US 05.03.01
-#### As a task requester, I want to be notified of a bid on my tasks.
-##### Use Case 12: Get Notification 
+##### Use Case 11: Notify
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
@@ -200,24 +170,8 @@
 | **Extends** | |
 | **Related Artifacts** | |
 
-### US 05.02.01
-#### As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
-##### Use Case 13: Bidding list
-|  Category | Description |   
-|---|---|  
-| **Participating Actors** |  |
-| **Goal** |   |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** | |
-| **Includes**|  |
-| **Extends** | |
-| **Related Artifacts** | |
-
-
-##### Use Case 14: Draft Task
+### US 08.01.01
+##### Use Case 12: Draft Task
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  Requester|
@@ -225,14 +179,14 @@
 | **Trigger** | Requester adds or edits a task offline. |
 | **PreCondition** | Requester knows details of a task |
 | **PostCondition**| On success, a draft task is made and saved. Once the requester is connected, the draft is synchronized. |
-| **Flow** |  1.    Requester provides details of a task<br>2.    Requester confirms to save the draft<br>3.    Draft is saved<br>4.    Draft is synchronized once requester is reconnected
- |
+| **Flow** |  1.    Requester provides details of a task<br>2.    Requester confirms to save the draft<br>3.    Draft is saved<br>4.    Draft is synchronized once requester is reconnected|
 | **Exceptions** | 4.1 Draft is in illegal form such as missing required information. Synchronization fails, requester is notified.|
 | **Includes**|  |
 | **Extends** | 1. Add task; 3. Edit task|
 | **Related Artifacts** | |
 
-##### Use Case 15: Set Photograph
+### US 09.01.01
+##### Use Case 13: Set Photograph
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  Requester|
@@ -247,7 +201,8 @@
 | **Extends** | |
 | **Related Artifacts** | 15. Restrict photograph size|
 
-##### Use Case 16: View Photograph
+### US 09.02.01
+##### Use Case 14: View Photograph
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User|
@@ -261,8 +216,8 @@
 | **Extends** | |
 | **Related Artifacts** ||
 
-
-##### Use Case 17: Restrict Photograph Size
+### US 09.03.01
+##### Use Case 15: Restrict Photograph Size
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | SysAdmin|
@@ -276,22 +231,47 @@
 | **Extends** | |
 | **Related Artifacts** | 13. Set photograph |
 
-##### Use Case 18: Set Location
+### US 10.01.01
+##### Use Case 16: Set Location
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | SysAdmin|
-| **Goal** | Limit the size of photograph uploaded under 65536 bytes. |
-| **Trigger** | Sys admin wants to set a restriction on uploading photograph. |
-| **PreCondition** | Sys admin knows the restriction he wants to set up. |
-| **PostCondition**| On success, uploading photograph to database has to keep the size under 65536 bytes. |
-| **Flow** |  1.    Sys admin specifies details of restriction<br>2.    Restriction is applied|
-| **Exceptions** | |
+| **Participating Actors** | Requester|
+| **Goal** | Set a location information to a task of his. |
+| **Trigger** | Requester wants to set a location as further information to a task of his. |
+| **PreCondition** | Requester has a task to add the location information and knows what location he wants to add. |
+| **PostCondition**| On success, a location is added as further information to the selected task. |
+| **Flow** |  1.    Requester selects a task of his<br>2.    A map pops up<br>3.    Requester selects a geo location on the map<br>4.    Requester confirms the geo location to set up<br>5.    System saves information to database|
+| **Exceptions** | 3.1 Requester does not specify a geo location. Confirm to save is not available and no saving occurs. |
+| **Includes**| 1. Add task; 3. Edit task|
+| **Extends** | |
+| **Related Artifacts** | |
+
+### US 10.02.01
+##### Use Case 17: Search Via Geo
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Provider |
+| **Goal** | View all available tasks having geo location within 5km of provider’s current location |
+| **Trigger** | Provider wants to view all available tasks near him. |
+| **PreCondition** | Provider’s current geo location is available. |
+| **PostCondition**| On success, all tasks (requested or bidded) within 5km of provider’s current geo location is shown on a map. |
+| **Flow** |  1.    Provider chooses to search via geo<br>2.    System gets provider’s current geo location<br>3.    System fetches information from database<br>4.    A map of all available tasks is shown |
+| **Exceptions** | 2. Fails to get current location<br>2.1 Provider is notified through a message<br>3. Fails to fetch information from database<br>3.1 An error message is displayed<br>4. No matched result<br>4.1 A “No available task nearby.” is displayed. |
 | **Includes**| |
 | **Extends** | |
-| **Related Artifacts** | 13. Set photograph |
+| **Related Artifacts** | |
 
-
-
-
-
-
+### US 10.03.01
+##### Use Case 17: View Location
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User|
+| **Goal** | View geo location of a task on a map. |
+| **Trigger** | Requester or provider wants to know geo information of a task. |
+| **PreCondition** | User knows which task he wants to know about geo location. |
+| **PostCondition**| On success, a map indicating geo location of a task is displayed. |
+| **Flow** |  1.    User indicates which task he wants to view<br>2.    System fetches information of the task from database<br>3.    Geo location on a map is shown |
+| **Exceptions** | 2. No geo location of the selected task is found in database<br>2.1 User is notified that no geo location of that task is found |
+| **Includes**| 6.Search |
+| **Extends** | |
+| **Related Artifacts** | |

@@ -10,7 +10,7 @@
 | **PreCondition** |Requester logged in  |
 | **PostCondition**|On success, a new task is added to the task requester's  <br> task list |
 | **Flow** |1. Requestor selects the add option <br> 2.System displays required fields to be filled by task requester <br> detail <br> 2. Task requester confirms to add new task <br> 3. System saves information to database <br> 4. System displays success message  |
-| **Exceptions** |2.1 Invalid information entered <br> 2.2 Required information is empty <br> 3. Task already exists |
+| **Exceptions** |2.1 Invalid information entered <br> 2.2 Required information is empty <br> 3.1 Duplicate task 3.2 System displays warning message |
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -24,8 +24,8 @@
 | **Trigger** |Requester selects My Task option on Home Screen (See view My Tasks section on storyboard)  <br> statuses |
 | **PreCondition** | Requester logged in |
 | **PostCondition**|On success, a list of requester's task is displayed with title <br> and status of each task.  |
-| **Flow** |1. Requester selects My Task popupmenu option on Home Screen <br> 2. System fetches information from database <br> 3. System displays Task list for requestor to view   |
-| **Exceptions** |2. Fetching information from server fails <br> <br> 3. Requester has no task to be displayed |
+| **Flow** |1. Requester selects My Task popupmenu option on Home Screen <br> 2. System retrieves information to display <br> 3. System displays Task list for requestor to view |
+| **Exceptions** |2.1 Fetching information from server fails <br> <br> 2.2 Requester has no task to be displayed |
 | **Includes**|  |
 | **Extends** |10. Bid on task|
 | **Related Artifacts** | |
@@ -40,7 +40,7 @@
 | **PreCondition** |Requester has task(s) in his task list and is selected  |
 | **PostCondition**|On success, the selected task details are updated <br>   |
 | **Flow** |1. Requestor selects task edit option 2.System retrieves task's details from database<br> details <br>  3. Requester enters required fields to be updated<br> 3. System saves information to database <br> 4. System displays success message  |
-| **Exceptions** |2.1 Invalid information entered <br> 2.2 Required information remains empty <br> 3.fetching information from server fails |
+| **Exceptions** |2.1 Invalid information entered <br> 2.2 Required information remains empty <br> 3.1 fetching information from server fails |
 | **Includes**|5. View details |
 | **Extends** |7. Set status |
 | **Related Artifacts** | |
@@ -54,7 +54,7 @@
 | **Trigger** |Requester selects delete option from popup menu (See MyTasks page on storyboard)  |
 | **PreCondition** |Requester logged in and has a task to be removed on his <br> list. The task must not be assigned (or done) |
 | **PostCondition**| On success, task is removed from the My Tasks list   |
-| **Flow** |1. Requester selects a task's delete option from list <br> <br> 2. System displays message to alert this action <br> 4.Requester confirms action 3. System removes information from list of tasks <br> 4. System displays success message |
+| **Flow** |1. Requester selects a task's delete option from list <br> <br> 2. System displays message to alert this action <br> 3.Requester confirms action<br> 4. System removes information from list of tasks <br>  |
 | **Exceptions** |1.1 No tasks shown in list |
 | **Includes**|  |
 | **Extends** |6. Search |

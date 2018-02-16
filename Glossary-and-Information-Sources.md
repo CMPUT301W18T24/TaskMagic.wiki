@@ -20,7 +20,8 @@
 
 # **Competitive Products**
 [kijiji](https://www.kijiji.ca)  
-[Uber](https://www.uber.com)
+[Uber](https://www.uber.com)  
+[Ebay](https://www.ebay.ca)  
 
 
 # **License**

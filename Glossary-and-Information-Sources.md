@@ -22,7 +22,7 @@
 [kijiji](https://www.kijiji.ca)  
 [Uber](https://www.uber.com)  
 [Ebay](https://www.ebay.ca)  
-
+[taskrabbit](https://www.taskrabbit.com)
 
 # **License**
 Copyright 2018 Yuandi Wu, Yipu Chen, Fanjie Shen, Shi Yan, Hamdi Yusuf, Harrold Paderan

@@ -54,7 +54,7 @@
 | **Trigger** |Requester selects delete option from popup menu (See MyTasks page on storyboard)  |
 | **PreCondition** |Requester logged in and has a task to be removed on his <br> list. The task must not be assigned (or done) |
 | **PostCondition**| On success, task is removed from the My Tasks list   |
-| **Flow** |1. Requester selects a task's delete option from list <br> <br> 2. System displays message to alert this action <br> 3.Requester confirms action<br> 4. System removes information from list of tasks <br>  |
+| **Flow** |1. Requester selects a task's delete option from list <br> 2. System displays message to alert this action <br> 3.Requester confirms action<br> 4. System removes information from list of tasks <br>  |
 | **Exceptions** |1.1 No tasks shown in list |
 | **Includes**|  |
 | **Extends** |6. Search |
@@ -71,7 +71,7 @@
 | **Trigger** | Requester selects view details option on task popup menu (see My Task section on storyboard)  |
 | **PreCondition** | Requester has task(s) in his task list and is selected. |
 | **PostCondition**| On success, the selected task shows its details |
-| **Flow** |  1. Requester selects a task's view details option<br><br>2.System fetches information to display<br>4. System displays task details |
+| **Flow** |  1. Requester selects a task's view details option<br>2.System fetches information to display<br>3. System displays task details |
 | **Exceptions** |1.1 No tasks on my task list<br>2.1 Fetching information fails, a fail message is displayed |
 | **Includes**|  |
 | **Extends** |3.Edit task |
@@ -87,7 +87,7 @@
 | **Trigger** | provider selects the search option on Home screen (see Search section on Storyboard) |
 | **PreCondition** | Keywords provided |
 | **PostCondition**| Any tasks with status: requested or bidded matches the keywords provided is shown in a list |
-| **Flow** | 1. Provider selects Search option on HomeScreen <br>2. Provider enter keywords in the search box   <br>3.System fetches matching information to display<br>4. System displays matching tasks in a list  |
+| **Flow** | 1. Provider selects Search option on HomeScreen <br>2. Provider enter keywords in the search box   <br>3.System fetches matching information to display<br>4. System displays matching tasks in a list |
 | **Exceptions** | 3.1 Fetching error, fail message is displayed<br>4.1 No task matches. A “No result.” message is displayed|
 | **Includes**| View list |
 | **Extends** | Search via geo|
@@ -102,7 +102,7 @@
 | **Trigger** | Requester selects a task's edit option on popupmenu (See edit details section on storyboard)  |
 | **PreCondition** | Requester has a task on his list selected |
 | **PostCondition**| On success, status of the task satisfies requester’s expectation |
-| **Flow** | 1. Requester select task's edit option on My task page<br>2.System retrieves details to display 3. Requester updates status field <br>4.Requestor selects saves option  5.System displays success message|
+| **Flow** | 1. Requester select task's edit option on My task page<br>2.System retrieves details to display<br> 3. Requester updates status field <br>4.Requestor selects saves option<br> 5.System displays success message|
 | **Exceptions** |2.1 System fails to retrieve details display error message<br>5.1 System fails to save data display error message.|
 | **Includes**| View details; Notify |
 | **Extends** | |
@@ -149,7 +149,7 @@
 | **Trigger** | Provider selects make bid option on task popupmenu (see Make Bid Section on storyboard)|
 | **PreCondition** | A requested or bidded task is selected by provider |
 | **PostCondition**| On success, a bid is made. Amount bidded by provider is shown on the selected task. Status of task is now bidded if it’s requested initially. |
-| **Flow** |  1.    Provider selects a task<br>2. Provider chooses to bid on the task<br>3.System transitions to make bid page <br> 4.Provider enters a monetary amount<br>5.Provider confirms bid<br>5. System displays success message |
+| **Flow** |  1.    Provider selects a task<br>2. Provider chooses to bid on the task<br>3.System transitions to make bid page <br> 4.Provider enters a monetary amount<br>5.Provider confirms bid<br>6. System displays success message |
 | **Exceptions** |2.1 Task is not biddable. No saving occurs and provider is notified<br>4.1 An illegal amount is entered. No saving occurs and provider is notified<br>5.1 Fails to save information. Error message is displayed.|
 | **Includes**| View list |
 | **Extends** | |
@@ -179,7 +179,7 @@
 | **Trigger** | Requester adds or edits a task offline (see Create Task and My Tasks Section on storyboard) |
 | **PreCondition** | Requester knows details of a task |
 | **PostCondition**| On success, a draft task is made and saved. Once the requester is connected, the draft is synchronized. |
-| **Flow** |  1. Requester selects create task or edit task option on display<br>2. Requester enters required fields<br> 3. Requester confirms to save the draft<br>3. Draft is synchronized once requester is reconnected|
+| **Flow** |  1. Requester selects create task or edit task option on display<br>2. Requester enters required fields<br> 3. Requester confirms to save the draft<br>4. Draft is synchronized once requester is reconnected|
 | **Exceptions** | 4.1 Draft is in invalid format such as missing required information. Synchronization fails, requester is notified.|
 | **Includes**|  |
 | **Extends** | 1. Add task; 3. Edit task|
@@ -240,7 +240,7 @@
 | **Trigger** | Requester selects set location option on create task and edit task page(see storyboard for further information) |
 | **PreCondition** | Requester has a task to add the location information and knows what location he wants to add. |
 | **PostCondition**| On success, a location is added as further information to the selected task. |
-| **Flow** |  1.    Requester selects a task to create or edit<br>2. Requestor selects set location option 3.    Requester selects a geolocation on the map<br>4.    Requester confirms the geolocation to set up<br>5.    System displays success message|
+| **Flow** |  1.    Requester selects a task to create or edit<br>2. Requestor selects set location option<br> 3.    Requester selects a geolocation on the map<br>4.    Requester confirms the geolocation to set up<br>5.    System displays success message|
 | **Exceptions** | 3.1 Requester does not specify a geolocation.  |
 | **Includes**| 1. Add task; 3. Edit task|
 | **Extends** | |
@@ -271,7 +271,7 @@
 | **PreCondition** | Provider’s current geo location is available |
 | **PostCondition**| On success, all tasks (requested or bidded) within 5km of provider’s current geo location is shown on a map |
 | **Flow** |  1.    Provider chooses to search via geo<br>2.    System gets provider’s current geo location<br>3.    System fetches information from database<br>4.    A map of all available tasks is shown |
-| **Exceptions** | 2. Fails to get current location<br>2.1 Provider is notified through a message<br>3. Fails to fetch information from database<br>3.1 An error message is displayed<br>4. No matched result<br>4.1 A “No available task nearby.” is displayed. |
+| **Exceptions** | 2.1 Fails to get current location<br>2.2 Provider is notified through a message<br> <br>3.1 An error message is displayed<br>3.2. “No available tasks nearby.” is displayed. |
 | **Includes**| 6.Search |
 | **Extends** | |
 | **Related Artifacts** | |

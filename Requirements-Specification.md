@@ -261,7 +261,7 @@
 | **Extends** | |
 | **Related Artifacts** | |
 
-### Use Case 17: Search Via Geo
+### Use Case 18: Search Via Geo
 ##### US 10.03.01
 |  Category | Description |   
 |---|---|  

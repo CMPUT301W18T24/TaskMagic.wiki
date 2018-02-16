@@ -12,6 +12,7 @@
 | **Task Event** |Refer to a single task object |
 | **Task List** | Refer to a view object contains all habit events |
 | **Detail**| Refers to detail information of the Task event |
+| **Edit**| User can edit tasks on-line(off-line) of their tasks|
 | **Status**| The current state of a Task, refer to details|
 | **Date**| The current date or the date of the Task event post/done|
 | **Location**|The current location or the location of the Task event|

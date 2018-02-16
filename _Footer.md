@@ -1,1 +1,1 @@
-For a better view see TaskMagic.png file on our Doc folder
+For a better view of storyboard see TaskMagic.png file on our Doc folder

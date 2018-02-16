@@ -1,7 +1,7 @@
 # Task Basics
 
-### US01.01.01 
-##### Use Case 1:  Add Task
+### Use Case 1:  Add Task
+##### US01.01.01 
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Requester|
@@ -15,8 +15,8 @@
 | **Extends** | |
 | **Related Artifacts** | |
 
-### US 01.02.01, 05.02.01, 05.04.01, 06.01.01, 06.02.01
-##### Use Case 2: View List
+### Use Case 2: View List
+##### US 01.02.01, 05.02.01, 05.04.01, 06.01.01, 06.02.01
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Requester  |
@@ -30,8 +30,8 @@
 | **Extends** |10. Bid on task|
 | **Related Artifacts** | |
 
-### US 01.03.01, 05.06.01, 05.07.01
-##### Use Case 3: Edit Task
+### Use Case 3: Edit Task
+##### US 01.03.01, 05.06.01, 05.07.01
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Requester |
@@ -45,8 +45,8 @@
 | **Extends** |7. Set status |
 | **Related Artifacts** | |
 
-### US 01.04.01
-##### Use Case 4: Remove Task
+### Use Case 4: Remove Task
+##### US 01.04.01
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Requester |
@@ -62,8 +62,8 @@
 
 
 # Task Details
-### US 02.01.01, 05.05.01
-##### Use Case 5: View Task Details
+### Use Case 5: View Task Details
+##### US 02.01.01, 05.05.01
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Requester |
@@ -78,8 +78,8 @@
 | **Related Artifacts** | |
 
 # Searching 
-### US 04.01.01, 04.02.01
-##### Use Case 6: Search
+### Use Case 6: Search
+##### US 04.01.01, 04.02.01
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Provider |
@@ -93,8 +93,8 @@
 | **Extends** | Search via geo|
 | **Related Artifacts** | |
 
-### US 02.02.01, 07.01.01, 07.02.01
-##### Use Case 7: Set Task Status
+### Use Case 7: Set Task Status
+##### US 02.02.01, 07.01.01, 07.02.01
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Requester  |
@@ -109,8 +109,8 @@
 | **Related Artifacts** | |
 
 # User Profile
-### US 03.01.01, 03.03.01
-##### Use Case 8: View User Profile
+### Use Case 8: View User Profile
+##### US 03.01.01, 03.03.01
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User|
@@ -124,8 +124,8 @@
 | **Extends** | Edit profile|
 | **Related Artifacts** | |
 
-### US 03.02.01
-##### Use Case 9: Edit User Profile
+### Use Case 9: Edit User Profile
+##### US 03.02.01
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User  |
@@ -140,8 +140,8 @@
 | **Related Artifacts** | |
 
 # Task Bidding
-### US 03.02.01
-##### Use Case 10: Make Bids
+### Use Case 10: Make Bids
+##### US 03.02.01
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Provider |
@@ -155,8 +155,8 @@
 | **Extends** | |
 | **Related Artifacts** | |
 
-### US 05.03.01
-##### Use Case 11: Notify
+### Use Case 11: Notify
+##### US 05.03.01
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
@@ -170,8 +170,8 @@
 | **Extends** | |
 | **Related Artifacts** | |
 
-### US 08.01.01
-##### Use Case 12: Draft Task
+### Use Case 12: Draft Task
+##### US 08.01.01
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  Requester|
@@ -185,8 +185,8 @@
 | **Extends** | 1. Add task; 3. Edit task|
 | **Related Artifacts** | |
 
-### US 09.01.01
-##### Use Case 13: Set Photograph
+### Use Case 13: Set Photograph
+##### US 09.01.01
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  Requester|
@@ -201,8 +201,8 @@
 | **Extends** | |
 | **Related Artifacts** | 15. Restrict photograph size|
 
-### US 09.02.01
-##### Use Case 14: View Photograph
+### Use Case 14: View Photograph
+##### US 09.02.01
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User|
@@ -216,8 +216,8 @@
 | **Extends** | |
 | **Related Artifacts** ||
 
-### US 09.03.01
-##### Use Case 15: Restrict Photograph Size
+### Use Case 15: Restrict Photograph Size
+##### US 09.03.01
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | SysAdmin|
@@ -231,8 +231,8 @@
 | **Extends** | |
 | **Related Artifacts** | 13. Set photograph |
 
-### US 10.01.01
-##### Use Case 16: Set Location
+### Use Case 16: Set Location
+##### US 10.01.01
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Requester|
@@ -246,8 +246,8 @@
 | **Extends** | |
 | **Related Artifacts** | |
 
-### US 10.02.01
-##### Use Case 17: View Location
+### Use Case 17: View Location
+##### US 10.02.01
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
@@ -261,8 +261,8 @@
 | **Extends** | |
 | **Related Artifacts** | |
 
-### US 10.03.01
-##### Use Case 17: Search Via Geo
+### Use Case 17: Search Via Geo
+##### US 10.03.01
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Provider|

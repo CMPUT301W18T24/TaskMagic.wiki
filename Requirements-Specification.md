@@ -7,10 +7,10 @@
 |---|---|  
 | **Participating Actors** | Task Requester|
 | **Goal** |Requester adds a task to his tasks assigned list with <br> details  |
-| **Trigger** |  Requester wants to assign a new task |
+| **Trigger** |  Requester select add option on Home Screen |
 | **PreCondition** |Requester logged in  |
-| **PostCondition**|On success, a new task is added to the task requester's <br> task list and able to be made bid on by task providers  |
-| **Flow** |1. System prompts task requester to provide required <br> detail <br> 2. Task requester confirms to add new task <br> 3. System saves information to database <br> 4. System displays success message  |
+| **PostCondition**|On success, a new task is added to the task requester's <br> task list |
+| **Flow** |1. Requestor selects the add option <br> 2.System required fields to be filled by task requester <br> detail <br> 2. Task requester confirms to add new task <br> 3. System saves information to database <br> 4. System displays success message  |
 | **Exceptions** |2.1 Invalid information entered <br> 2.2 Required information is empty <br> 3. Task already exists |
 | **Includes**|  |
 | **Extends** | |

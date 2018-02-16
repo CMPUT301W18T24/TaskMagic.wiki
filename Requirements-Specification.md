@@ -101,7 +101,7 @@
 # User Profile
 ### US 03.01.01
 #### As a user, I want a profile with a unique username and my contact information.
-##### Use Case 7: User Profile
+##### Use Case 7: View User Profile
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User|
@@ -119,7 +119,7 @@
 #### As a user, I want to edit the contact information in my profile.
 ### US 03.03.01
 #### As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
-##### Use Case 8: Edit Contact
+##### Use Case 8: Edit User Profile
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User  |
@@ -162,8 +162,7 @@
 | **PreCondition** | Keywords provided |
 | **PostCondition**| Any tasks with status: requested or bidded matches the keywords provided is shown in a list |
 | **Flow** | 1.    Provider specifies keywords<br>2.    Provider presses ‘Search’ button<br>3.    System fetches information from database<br>4.    System displays tasks information |
-| **Exceptions** | 3.1 Fetching error, fail message is displayed<br>4.1 No task matches. A “No result.” message is displayed
-|
+| **Exceptions** | 3.1 Fetching error, fail message is displayed<br>4.1 No task matches. A “No result.” message is displayed|
 | **Includes**| View list |
 | **Extends** | Search via geo|
 | **Related Artifacts** | |
@@ -180,8 +179,7 @@
 | **PreCondition** | A requested or bidded task is selected by provider |
 | **PostCondition**| On success, a bid is made. Amount bidded by provider is shown to the selected task. Status of task is now bidded if it’s requested initially. |
 | **Flow** |  1.    Provider selects a task<br>2.    Provider chooses to bid on the task<br>3.    System prompts to enter a monetary amount<br>4.    Provider enters an amount<br>5.    System saves information to database |
-| **Exceptions** |2.1 Task is not biddable. No saving occurs and provider is notified<br>4.1 An illegal amount is entered. No saving occurs and provider is notified<br>5.1 Fails to save information. Error message is displayed.
- |
+| **Exceptions** |2.1 Task is not biddable. No saving occurs and provider is notified<br>4.1 An illegal amount is entered. No saving occurs and provider is notified<br>5.1 Fails to save information. Error message is displayed.|
 | **Includes**| View list |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -219,6 +217,21 @@
 | **Extends** | |
 | **Related Artifacts** | |
 
+
+##### Use Case 13: Draft Task
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** |  Requester|
+| **Goal** | Requester adds or edits a task of his when offline. The draft is synchronized once reconnected.  |
+| **Trigger** | Requester adds or edits a task offline. |
+| **PreCondition** | Requester knows details of a task |
+| **PostCondition**| On success, a draft task is made and saved. Once the requester is connected, the draft is synchronized. |
+| **Flow** |  1.    Requester provides details of a task<br>2.    Requester confirms to save the draft<br>3.    Draft is saved<br>4.    Draft is synchronized once requester is reconnected
+ |
+| **Exceptions** | 4.1 Draft is in illegal form such as missing required information. Synchronization fails, requester is notified.|
+| **Includes**|  |
+| **Extends** | 1. Add task; 3. Edit task|
+| **Related Artifacts** | |
 
 
 

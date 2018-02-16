@@ -18,6 +18,8 @@
 | **Location**|The current location or the location of the Task event|
 | **Photographs**| The photo that contains details to a task|
 
+# **Competitive Products**
+
 
 
 # **License**

@@ -9,7 +9,7 @@
 | **Trigger** |  Requester select add option on Home Screen (see Create Task section on storyboard)|
 | **PreCondition** |Requester logged in  |
 | **PostCondition**|On success, a new task is added to the task requester's  <br> task list |
-| **Flow** |1. Requestor selects the add option <br> 2.System displays required fields to be filled by task requester <br> detail <br> 2. Task requester confirms to add new task <br> 3. System saves information to database <br> 4. System displays success message  |
+| **Flow** |1. Requestor selects the add option <br> 2.System displays required fields to be filled by task requester<br> 3. Task requester confirms to add new task <br> 4. System saves information to database <br> 5. System displays success message  |
 | **Exceptions** |2.1 Invalid information entered <br> 2.2 Required information is empty <br> 3.1 Duplicate task 3.2 System displays warning message |
 | **Includes**|  |
 | **Extends** | |

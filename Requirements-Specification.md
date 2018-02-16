@@ -2,7 +2,7 @@
 
 ### Use Case 1:  Add Task
 ##### US01.01.01 
-##### See mockup Create Task Flow
+##### See TaskMagic.png -> Create Task Flow
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Requester|
@@ -18,6 +18,7 @@
 
 ### Use Case 2: View List
 ##### US 01.02.01, 05.02.01, 05.04.01, 06.01.01, 06.02.01
+##### See TaskMagic.png -> Home
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Requester  |
@@ -33,6 +34,7 @@
 
 ### Use Case 3: Edit Task
 ##### US 01.03.01, 05.06.01, 05.07.01
+##### See TaskMagic.png -> Edit Task Flow
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Requester |
@@ -48,6 +50,7 @@
 
 ### Use Case 4: Remove Task
 ##### US 01.04.01
+##### See TaskMagic.png -> My Task Flow -> MyTasks -> drop down menu
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Requester |
@@ -65,6 +68,7 @@
 # Task Details
 ### Use Case 5: View Task Details
 ##### US 02.01.01, 05.05.01
+##### See TaskMagic.png -> View Task Flow -> ViewTask
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Requester |
@@ -81,6 +85,7 @@
 # Searching 
 ### Use Case 6: Search
 ##### US 04.01.01, 04.02.01
+##### See TaskMagic.png -> Search Keyword Flow
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Provider |
@@ -96,6 +101,7 @@
 
 ### Use Case 7: Set Task Status
 ##### US 02.02.01, 07.01.01, 07.02.01
+##### See TaskMagic.png -> Edit Task Flow -> Edit Task
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Requester  |
@@ -112,6 +118,7 @@
 # User Profile
 ### Use Case 8: View User Profile
 ##### US 03.01.01, 03.03.01
+##### See TaskMagic.png -> Home, Edit Profile, also otherUserProfile
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User|
@@ -127,6 +134,7 @@
 
 ### Use Case 9: Edit User Profile
 ##### US 03.02.01
+##### See TaskMagic.png -> Home -> Edit Profile
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User  |
@@ -143,6 +151,7 @@
 # Task Bidding
 ### Use Case 10: Make Bids
 ##### US 03.02.01
+##### See TaskMagic.png -> Make Bid Flow
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task Provider |
@@ -158,6 +167,7 @@
 
 ### Use Case 11: Notifications
 ##### US 05.03.01
+##### See TaskMagic.png -> Notification Flow
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
@@ -173,6 +183,7 @@
 
 ### Use Case 12: Draft Task
 ##### US 08.01.01
+##### See TaskMagic.png -> Create Task Flow
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  Requester|
@@ -188,6 +199,7 @@
 
 ### Use Case 13: Set Photograph
 ##### US 09.01.01
+##### See TaskMagic.png -> Create Task Flow -> CreateTask -> Photots
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  Requester|
@@ -204,6 +216,7 @@
 
 ### Use Case 14: View Photograph
 ##### US 09.02.01
+##### See TaskMagic.png -> View Task Flow -> ViewImage
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User|
@@ -234,6 +247,7 @@
 
 ### Use Case 16: Set Location
 ##### US 10.01.01
+##### See TaskMagic.png -> Create Task Flow -> Set Location -> Map
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Requester|
@@ -249,6 +263,7 @@
 
 ### Use Case 17: View Location
 ##### US 10.02.01
+##### See TaskMagic.png -> View Task Flow -> ViewTask -> Map
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
@@ -264,6 +279,7 @@
 
 ### Use Case 18: Search Via Geo
 ##### US 10.03.01
+##### See TaskMagic.png -> Map Flow
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Provider|

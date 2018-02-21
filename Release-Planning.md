@@ -25,10 +25,25 @@ Please refer to Documentation folder for better view of Breakdown.<br>
 #### Requirements Specification: Yipu Chen, Fanjie Shen, Harrold Paderan, Shi Yan
 **Date Started:** Feb 14, 2018 <br>
 **Designated Date of Completion:** Feb. 16, 2018 <br>
-**Rough Draft:** created by Yipu Chen and Fanjie Shen. <br>
-**Draft Editing and Revising:** done by Harrold Paderan and Shi Yan
+**Rough Draft:** Yipu Chen and Fanjie Shen. <br>
+**Draft Editing and Revising:** Harrold Paderan and Shi Yan
 
 #### Release Planning: Shi Yan
 **Date Started:** Feb 14, 2018 <br>
 **Designated Date of Completion:** Feb 16, 2018
 
+<br>
+
+### Project Part 3:
+
+#### Addressing Feedback: Shi Yan
+**Date Started:** <br>
+**Designated Date of Completion:** <br>
+
+#### OO Design and Analysis: Shi Yan, Hamdi Yusuf
+**Date Started:** Feb 21, 2018 <br>
+**Designated Date of Completion:** Feb 25, 2018 <br>
+
+#### Unit Testing: Yuandi Wu, Fanjie Shen. Yipu Chen, Harrold Paderan
+**Date Started:** Feb 21, 2018 <br>
+**Designated Date of Completion:** Feb 25, 2018 <br>

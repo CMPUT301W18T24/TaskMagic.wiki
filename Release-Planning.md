@@ -38,7 +38,7 @@ Please refer to Documentation folder for better view of Breakdown.<br>
 
 #### Addressing Feedback: Shi Yan
 **Date Started:** <br>
-**Designated Date of Completion:** <br>
+**Designated Date of Completion:** Feb 25, 2018 <br>
 
 #### OO Design and Analysis: Shi Yan, Hamdi Yusuf
 **Date Started:** Feb 21, 2018 <br>

@@ -43,7 +43,7 @@ Please refer to Documentation folder for better view of Breakdown.<br>
 #### OO Design and Analysis: Shi Yan, Hamdi Yusuf
 * **Date Started:** Feb 21, 2018 <br>
 **Designated Date of Completion:** Feb 25, 2018 <br>
-* [[Google Document of UML Class Diagram Breakdown|https://docs.google.com/document/d/1CQjjnyi534HCI4hTtRLrax6qNZGACsNWyNHfcy4VguY/edit?usp=sharing]]
+* [[Google Document of UML Class Diagram Work Breakdown|https://docs.google.com/document/d/1CQjjnyi534HCI4hTtRLrax6qNZGACsNWyNHfcy4VguY/edit?usp=sharing]]
 
 #### Unit Testing: Yuandi Wu, Fanjie Shen. Yipu Chen, Harrold Paderan
 * **Date Started:** Feb 21, 2018 <br>

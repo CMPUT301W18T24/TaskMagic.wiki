@@ -50,4 +50,4 @@ Please refer to Documentation folder for better view of Breakdown.<br>
 
 #### Elastic Search: Hamdi Yusuf, Shi Yan, Harrold Paderan
 **Date Started:** Feb 21, 2018 <br>
-**Designated Date of Completeion:** TBD
+**Designated Date of Completion:** TBD

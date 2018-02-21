@@ -15,21 +15,21 @@ Please refer to Documentation folder for better view of Breakdown.<br>
 ### Project Part 2:
 
 #### Mockup diagram and UI flow: Hamdi Yusuf
-**Date Started:** Feb 14, 2018 <br>
+* **Date Started:** Feb 14, 2018 <br>
 **Designated Date of Completion:** Feb. 16, 2018
 
 #### Glossary: Yuandi Wu
-**Date Started:** Feb 14, 2018 <br>
+* **Date Started:** Feb 14, 2018 <br>
 **Designated Date of Completion:** Feb. 16, 2018
 
 #### Requirements Specification: Yipu Chen, Fanjie Shen, Harrold Paderan, Shi Yan
-**Date Started:** Feb 14, 2018 <br>
+* **Date Started:** Feb 14, 2018 <br>
 **Designated Date of Completion:** Feb. 16, 2018 <br>
-**Rough Draft:** Yipu Chen and Fanjie Shen. <br>
+* **Rough Draft:** Yipu Chen and Fanjie Shen. <br>
 **Draft Editing and Revising:** Harrold Paderan and Shi Yan
 
 #### Release Planning: Shi Yan
-**Date Started:** Feb 14, 2018 <br>
+* **Date Started:** Feb 14, 2018 <br>
 **Designated Date of Completion:** Feb 16, 2018
 
 <br>
@@ -37,17 +37,18 @@ Please refer to Documentation folder for better view of Breakdown.<br>
 ### Project Part 3:
 
 #### Addressing Feedback: Shi Yan
-**Date Started:** Feb 21, 2018 <br>
+* **Date Started:** Feb 21, 2018 <br>
 **Designated Date of Completion:** Feb 25, 2018 <br>
 
 #### OO Design and Analysis: Shi Yan, Hamdi Yusuf
-**Date Started:** Feb 21, 2018 <br>
+* **Date Started:** Feb 21, 2018 <br>
 **Designated Date of Completion:** Feb 25, 2018 <br>
+* [[Google Document of UML Class Diagram Breakdown|https://docs.google.com/document/d/1CQjjnyi534HCI4hTtRLrax6qNZGACsNWyNHfcy4VguY/edit?usp=sharing]]
 
 #### Unit Testing: Yuandi Wu, Fanjie Shen. Yipu Chen, Harrold Paderan
-**Date Started:** Feb 21, 2018 <br>
+* **Date Started:** Feb 21, 2018 <br>
 **Designated Date of Completion:** Feb 25, 2018 <br>
 
 #### Elastic Search: Hamdi Yusuf, Shi Yan, Harrold Paderan
-**Date Started:** Feb 21, 2018 <br>
+* **Date Started:** Feb 21, 2018 <br>
 **Designated Date of Completion:** TBD

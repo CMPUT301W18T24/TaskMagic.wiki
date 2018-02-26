@@ -20,3 +20,7 @@ The team consists of:
 2. [[User Interface Mockup and Storyboard|User-Interface-Mockup-and-Storyboard]]
 3. [[Release Planning|Release-Planning]]
 4. [[Glossary and Information Sources|Glossary-and-Information-Sources]]
+
+# **Project Part 3**
+1. [UML Diagram](https://github.com/CMPUT301W18T24/TaskMagic/blob/master/Doc/TaskMagicUML.png)
+2. [Unit Testing](https://github.com/CMPUT301W18T24/TaskMagic/tree/master/app/src/androidTest/java/com/example/taskmagic)

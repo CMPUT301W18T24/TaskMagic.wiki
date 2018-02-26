@@ -3,16 +3,16 @@
 |---|---|  
 | **TaskMagic/App** |Refer to this application, where app users can use it to view, create, or edit their task  |
 | **User** |A single user of the application |
-| **Current User** |Refer to the app user myself  |
+| **Current User** |Refer to the app user, myself  |
 | **Other User** | Users other than myself |
 | **System Administrator**| People who has access to informations or user's data of the app  |
-| **Requester**| The user can ask provider to get a task|
+| **Requester**| The user who can ask provider to get a task|
 | **Provider**| The user who can provide some tasks| 
-| **Username/Account** | An unique identification of app user  |
+| **Username/Account** | An unique identification of an app user  |
 | **Task Event** |Refer to a single task object |
-| **Task List** | Refer to a view object contains all habit events |
-| **Detail**| Refers to detail information of the Task event |
-| **Edit**| User can edit tasks on-line(off-line) of their tasks|
+| **Task List** | Refer to a view object that contains all task event |
+| **Detail**| Refers to the detailed information of the Task event |
+| **Edit**| User can edit their tasks on-line or off-line|
 | **Status**| The current state of a Task, refer to details|
 | **Date**| The current date or the date of the Task event post/done|
 | **Location**|The current location or the location of the Task event|

@@ -102,7 +102,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 
 As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.
 
-# Offline behavior
+# Offline Behavior
 
 ### US 08.01.01
 

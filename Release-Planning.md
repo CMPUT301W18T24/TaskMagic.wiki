@@ -53,3 +53,20 @@ Please refer to Documentation folder for better view of Breakdown.<br>
 * Research on ElasticSearch and watch YouTube videos on how to implement it
 * **Date Started:** Feb 21, 2018 <br>
 **Designated Date of Completion:** TBD
+
+### Project Part 4:
+**Firebase Setup:** Shi Yan, Hamdi Yusuf, Harrold Paderan <br>
+**XML Layouts:** Shi Yan, Hamdi Yusuf <br>
+**Login Page:** Fanjie Shen <br>
+**Sign-up User:** Fanjie Shen <br>
+**Add Task:** Harrold Paderan <br>
+**Add Photos:** Hamdi Yusuf <br>
+**View Task List:** Harrold Paderan <br>
+**Edit Task:** Yuandi Wu <br>
+**View Profile:** Shi Yan <br>
+**Rating Profile:** Shi Yan <br>
+**Add Bids:** Yipu Chen <br>
+**Geolocation:** Yuandi Wu <br>
+**View Detail:** Yipu Chen <br>
+**View Photos:** Yuandi Wu <br>
+

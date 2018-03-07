@@ -49,7 +49,7 @@ Please refer to Documentation folder for better view of Breakdown.<br>
 * **Date Started:** Feb 21, 2018 <br>
 **Designated Date of Completion:** Feb 25, 2018 <br>
 
-#### Elastic Search: Hamdi Yusuf, Shi Yan, Harrold Paderan
+#### Elastic Search: Hamdi Yusuf, Shi Yan, Firebase
 * Research on ElasticSearch and watch YouTube videos on how to implement it
 * **Date Started:** Feb 21, 2018 <br>
 **Designated Date of Completion:** TBD

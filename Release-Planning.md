@@ -56,9 +56,8 @@ Please refer to Documentation folder for better view of Breakdown.<br>
 
 ### Project Part 4:
 **Firebase Setup:** Shi Yan, Hamdi Yusuf <br>
-**XML Layouts:** Shi Yan, Hamdi Yusuf <br>
-**Login Page:** Fanjie Shen <br>
-**Sign-up User:** Fanjie Shen <br>
+**XML Layouts:** Shi Yan, Fanjie Shen <br>
+**Login/Sign-Up Page:** Hamdi Yusuf <br>
 **Add Task:** Harrold Paderan <br>
 **Add Photos:** Hamdi Yusuf <br>
 **View Task List:** Harrold Paderan <br>

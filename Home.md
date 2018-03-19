@@ -24,3 +24,5 @@ The team consists of:
 # **Project Part 3**
 1. [UML Diagram](https://github.com/CMPUT301W18T24/TaskMagic/blob/master/Doc/TaskMagicUML.png)
 2. [Unit Testing](https://github.com/CMPUT301W18T24/TaskMagic/tree/master/app/src/androidTest/java/com/example/taskmagic)
+
+# **Project Part 4**

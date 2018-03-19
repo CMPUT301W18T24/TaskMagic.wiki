@@ -67,5 +67,5 @@ Please refer to Documentation folder for better view of Breakdown.<br>
 **Add Bids:** Yipu Chen <br>
 **Geolocation:** Yuandi Wu <br>
 **View Detail:** Yipu Chen <br>
-**View Photos:** Yuandi Wu <br>
+**HomeFeed:** Yuandi Wu <br>
 

@@ -26,3 +26,7 @@ The team consists of:
 2. [Unit Testing](https://github.com/CMPUT301W18T24/TaskMagic/tree/master/app/src/androidTest/java/com/example/taskmagic)
 
 # **Project Part 4**
+Please see Release Planning.
+
+# **Project Part 5**
+Please see Release Planning

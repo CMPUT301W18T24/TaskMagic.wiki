@@ -55,7 +55,7 @@ Please refer to Documentation folder for better view of Breakdown.<br>
 **Designated Date of Completion:** TBD
 
 ### Project Part 4:
-**Firebase Setup:** Shi Yan, Hamdi Yusuf, Harrold Paderan <br>
+**Firebase Setup:** Shi Yan, Hamdi Yusuf <br>
 **XML Layouts:** Shi Yan, Hamdi Yusuf <br>
 **Login Page:** Fanjie Shen <br>
 **Sign-up User:** Fanjie Shen <br>
@@ -64,7 +64,7 @@ Please refer to Documentation folder for better view of Breakdown.<br>
 **View Task List:** Harrold Paderan <br>
 **Edit Task:** Yuandi Wu <br>
 **View Profile:** Shi Yan <br>
-**Rating Profile:** Shi Yan <br>
+**Individual Tasks Views:** Shi Yan <br>
 **Add Bids:** Yipu Chen <br>
 **Geolocation:** Yuandi Wu <br>
 **View Detail:** Yipu Chen <br>

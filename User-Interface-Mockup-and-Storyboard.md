@@ -1,1 +1,1 @@
-[[https://github.com/CMPUT301W18T24/TaskMagic/tree/master/doc/TaskMagic.png]]
+[[https://github.com/CMPUT301W18T24/TaskMagic/tree/master/Doc/TaskMagic.png]]

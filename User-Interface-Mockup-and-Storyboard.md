@@ -1,1 +1,1 @@
-![](http://i66.tinypic.com/243knk8.png)
+![](TaskMagic.png)

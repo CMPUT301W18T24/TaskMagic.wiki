@@ -29,4 +29,4 @@ The team consists of:
 Please see Release Planning.
 
 # **Project Part 5**
-Please see Release Planning
+1. [Part 5 Planning](https://github.com/CMPUT301W18T24/TaskMagic/blob/master/Doc/Project%205%20To%20Do%20List.txt)
